@@ -1,0 +1,11 @@
+{
+  "type": "abyssal_hadal:hadal_trench",
+  "generator": {
+    "type": "minecraft:noise",
+    "settings": "abyssal_hadal:hadal",
+    "biome_source": {
+      "type": "minecraft:fixed",
+      "biome": "abyssal_hadal:hadal_depths"
+    }
+  }
+}
